@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    display: grid;
+    grid-template-columns:2fr,1fr,1fr ;
+    justify-self: center (propio de la etiqueta) ;
+    justify-content: para todos los objetos hijos(se coloca en padre);
+    justify-items: para hijos individualmente (se coloca en padre);
+    place-items: center;
+        header{
+        display: flex;
+        gap: 1rem;
+        list-style: none;
+        text-decoration: none;
+        padding: 1rem 2rem 3rem 4rem;
+        border-radius: 3rem;
+       }
+ //<!-- 0fr se refiere a las "fracciones" en las que se separara los elementos calculados automaticamente -->
+
+}
+header > nav{
+    padding: 1rem;
+}
+header > img{
+    width: 3rem;
+}
+header ul{
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+}
+header a{
+    text-decoration: none;
+    color: white;
+    background-color: red;
+    padding: .5rem 2rem;
+    border-radius: .5rem;
+
+}
